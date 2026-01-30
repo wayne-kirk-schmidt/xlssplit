@@ -1,0 +1,16 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Poetry virtual environment (in-project)
+.venv/
+
+# OS / editor junk
+.DS_Store
+__MACOSX/
+.vscode/
+.idea/
+
+# Logs and temp files
+*.log
+*.tmp

@@ -1,0 +1,30 @@
+[project]
+name = "xlssplit"
+version = "0.7.0"
+description = "Tools to help process multi tab Excel spreadsheets"
+authors = [
+    {name = "wayne.kirk.schmidt@gmail.com"}
+]
+license = {text = "Apache 2.0"}
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "openpyxl (>=3.1.5,<4.0.0)",
+    "pandas (>=3.0.0,<4.0.0)"
+]
+
+[dependency-groups]
+dev = [
+    "openpyxl (>=3.1.5,<4.0.0)",
+    "pandas (>=3.0.0,<4.0.0)"
+]
+
+[tool.poetry.extras]
+windows = ["pywin32"]
+
+[tool.poetry]
+package-mode = false
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
